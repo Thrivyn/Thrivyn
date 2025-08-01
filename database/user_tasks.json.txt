@@ -1,0 +1,32 @@
+{
+  "Muhammad Ahmad Shafeeque": [
+    {
+      "task_id": "task_1",
+      "description": "Oversee all team tasks and finalize delivery report formats.",
+      "assigned_at": "2025-07-30T10:00:00",
+      "status": "pending",
+      "submitted_image": null,
+      "report_path": null
+    }
+  ],
+  "Umama Shakeel": [
+    {
+      "task_id": "task_1",
+      "description": "Design the UI mockup for a task tracking dashboard using Figma.",
+      "assigned_at": "2025-07-30T10:05:00",
+      "status": "pending",
+      "submitted_image": null,
+      "report_path": null
+    }
+  ],
+  "Khola Mazhar": [
+    {
+      "task_id": "task_1",
+      "description": "Perform a penetration test on the local Flask-based app and generate a basic vulnerability report.",
+      "assigned_at": "2025-07-30T10:10:00",
+      "status": "pending",
+      "submitted_image": null,
+      "report_path": null
+    }
+  ]
+}
