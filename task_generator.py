@@ -1,8 +1,12 @@
 import os
 import openai
 import random
+from dotenv import load_dotenv
 
-openai.api_key = os.getenv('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')  # Secure key via env
+load_dotenv()  # Loads the .env file
+
+API_KEY = os.getenv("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")
+
 openai.api_base = "https://openrouter.ai/api/v1"
 
 fallback_tasks = {

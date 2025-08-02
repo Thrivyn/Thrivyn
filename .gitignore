@@ -1,0 +1,22 @@
+# ===  SECURITY-SENSITIVE FILES ===
+.env                 # API keys or passwords
+users.json           # Contains your team usernames and passwords
+
+# ===  PYTHON SYSTEM FILES ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===  VENV FOLDER (if you use virtual environments) ===
+venv/
+env/
+
+# ===  OS-SPECIFIC FILES ===
+.DS_Store            # macOS
+Thumbs.db            # Windows
+
+# ===  TEST FILES OR JUNK ===
+*.log
+*.tmp
+*.bak
